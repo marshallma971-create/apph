@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+</head>
+<body>
+
+<div class="container">
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <h2>Admin</h2>
+
+    <ul>
+      <li class="active"><i class="fa fa-home"></i><span>Dashboard</span></li>
+      <li><i class="fa fa-user"></i><span>Users</span></li>
+      <li><i class="fa fa-table"></i><span>Tables</span></li>
+      <li><i class="fa fa-chart-line"></i><span>Analytics</span></li>
+      <li><i class="fa fa-cog"></i><span>Settings</span></li>
+      <li><i class="fa fa-sign-out"></i><span>Logout</span></li>
+    </ul>
+  </div>
+
+  <!-- Main -->
+  <div class="main">
+
+    <!-- Top Bar -->
+    <div class="topbar">
+      <div class="toggle" onclick="toggleMenu()">
+        <i class="fa fa-bars"></i>
+      </div>
+
+      <div class="search">
+      <input type="text" placeholder="Search...">
+      </div>
+
+      <div class="user">
+        <img src="https://i.pravatar.cc/40">
+      </div>
+    </div>
+
+    <!-- Cards -->
+    <div class="cards">
+
+      <div class="card">
+        <div>
+          <h2>1,504</h2>
+          <span>Daily Views</span>
+        </div>
+        <i class="fa fa-eye"></i>
+      </div>
+
+      <div class="card">
+        <div>
+          <h2>80</h2>
+          <span>Sales</span>
+        </div>
+        <i class="fa fa-shopping-cart"></i>
+      </div>
+
+      <div class="card">
+        <div>
+          <h2>284</h2>
+          <span>Comments</span>
+        </div>
+        <i class="fa fa-comments"></i>
+      </div>
+
+      <div class="card">
+        <div>
+          <h2>$7,842</h2>
+          <span>Earnings</span>
+        </div>
+        <i class="fa fa-dollar-sign"></i>
+      </div>
+
+    </div>
+
+    <!-- Table -->
+    <div class="details">
+    <div class="recentOrders">
+        <div class="cardHeader">
+          <h2>Recent Orders</h2>
+        </div>
+
+        <table>
+          <thead>
+            <tr>
+              <td>Name</td>
+              <td>Price</td>
+              <td>Payment</td>
+              <td>Status</td>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td>Ali</td>
+              <td>$1200</td>
+              <td>Paid</td>
+              <td><span class="status delivered">Delivered</span></td>
+            </tr>
+
+            <tr>
+              <td>Ahmed</td>
+              <td>$800</td>
+              <td>Due</td>
+              <td><span class="status pending">Pending</span></td>
+            </tr>
+
+            <tr>
+              <td>Omar</td>
+              <td>$400</td>
+              <td>Paid</td>
+              <td><span class="status return">Return</span></td>
+            </tr>
+
+            <tr>
+              <td>Hassan</td>
+              <td>$950</td>
+              <td>Due</td>
+              <td><span class="status inprogress">In Progress</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+    </div>
+
+  </div>
+</div>
+
+<script>
+function toggleMenu(){
+  document.querySelector(".container").classList.toggle("active");
+}
+</script>
+
+</body>
+</html>
+              
+        
+
